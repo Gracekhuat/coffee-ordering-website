@@ -2,21 +2,15 @@
 
 A responsive coffee ordering website developed using **HTML, CSS, JavaScript, and Bootstrap**. The website allows customers to browse products, customise orders, manage a shopping cart, earn loyalty points, and submit feedback.
 
----
-
 ## Live Demo
 View the website here:
 https://github.com/Gracekhuat/coffee-ordering-website 
-
----
 
 ## Website Preview
 
 <p align="center">
   <img src="image/homepage.png" width="90%">
 </p>
-
----
 
 ## Technologies
 
@@ -26,15 +20,11 @@ https://github.com/Gracekhuat/coffee-ordering-website
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
----
-
 ## Project Overview
 
 This project was developed for a local coffee shop to provide customers with a simple online ordering experience.
 
 The website supports desktop, tablet, and mobile devices. It includes customer-facing functions and a basic business dashboard.
-
----
 
 ## Main Features
 
@@ -51,8 +41,6 @@ The website supports desktop, tablet, and mobile devices. It includes customer-f
 - Business dashboard
 - Local storage for saved data
 
----
-
 ## Website Pages
 
 | Page | Description |
@@ -64,8 +52,6 @@ The website supports desktop, tablet, and mobile devices. It includes customer-f
 | Feedback | Allows customers to submit and view feedback |
 | Dashboard | Displays business information such as orders, revenue, ratings, and popular products |
 | Account | Provides basic customer account access |
-
----
 
 ## Project Structure
 
@@ -91,8 +77,6 @@ The website supports desktop, tablet, and mobile devices. It includes customer-f
 - Use JavaScript to create interactive website functions.
 - Present basic business information through a dashboard.
 
----
-
 ## Key Development Areas
 
 ### Responsive Design
@@ -111,8 +95,6 @@ Local storage was used to retain cart information, loyalty points, and customer 
 
 The dashboard displays key information such as total orders, revenue, average customer rating, and the most popular product.
 
----
-
 ## Future Improvements
 
 - Connect the website to a database.
@@ -123,15 +105,11 @@ The dashboard displays key information such as total orders, revenue, average cu
 - Connect the dashboard to live sales data.
 - Improve accessibility and usability testing.
 
----
-
 ## Repository
 
 GitHub Repository
 
 https://github.com/Gracekhuat/coffee-ordering-website
-
----
 
 ## Author
 
